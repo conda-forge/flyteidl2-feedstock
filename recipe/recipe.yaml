@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.54"
+  version: "2.0.58"
 
 package:
   name: flyteidl2
@@ -10,7 +10,7 @@ package:
 source:
   # PyPI only has a wheel. The package is built from gen/python in the flyte repo.
   url: https://github.com/flyteorg/flyte/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5753834b5bd12b7437a8ff344d76ad0651844e890618ab885be8581c16b6fef2
+  sha256: c848ab567d42184ae79ebc31ae37dda85dcd39e9392c94af3a250a266d998853
   patches:
     # Upstream vendors generated buf/validate code that clashes with the
     # protovalidate package; depend on protovalidate for it instead.
